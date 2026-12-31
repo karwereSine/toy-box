@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#FF9F43"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <circle cx="256" cy="264" r="168" fill="#FFFFFF"/>
+  <!-- 熊猫耳朵 -->
+  <circle cx="136" cy="140" r="54" fill="#3D3028"/>
+  <circle cx="376" cy="140" r="54" fill="#3D3028"/>
+  <circle cx="136" cy="140" r="24" fill="#FF9AA2"/>
+  <circle cx="376" cy="140" r="24" fill="#FF9AA2"/>
+  <!-- 熊猫眼眶 -->
+  <ellipse cx="192" cy="252" rx="40" ry="48" transform="rotate(-14 192 252)" fill="#3D3028"/>
+  <ellipse cx="320" cy="252" rx="40" ry="48" transform="rotate(14 320 252)" fill="#3D3028"/>
+  <!-- 眼睛高光 -->
+  <circle cx="198" cy="242" r="14" fill="#FFFFFF"/>
+  <circle cx="314" cy="242" r="14" fill="#FFFFFF"/>
+  <circle cx="186" cy="264" r="6" fill="#FFFFFF"/>
+  <circle cx="326" cy="264" r="6" fill="#FFFFFF"/>
+  <!-- 腮红 -->
+  <ellipse cx="144" cy="306" rx="26" ry="16" fill="#FFB3C6"/>
+  <ellipse cx="368" cy="306" rx="26" ry="16" fill="#FFB3C6"/>
+  <!-- 鼻子与微笑 -->
+  <ellipse cx="256" cy="296" rx="22" ry="15" fill="#3D3028"/>
+  <path d="M222 330 Q256 364 290 330" fill="none" stroke="#3D3028" stroke-width="14" stroke-linecap="round"/>
+  <!-- 头顶小星星 -->
+  <polygon points="256,42 268,74 302,74 274,94 285,126 256,106 227,126 238,94 210,74 244,74" fill="#FFFDF5"/>
+</svg>
