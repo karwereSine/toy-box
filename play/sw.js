@@ -1,9 +1,9 @@
-const CACHE_NAME = 'baby-game-box-1798815218152';
+const CACHE_NAME = 'baby-game-box-1798815975159';
 const PRECACHE_ASSETS = [
   "./",
-  "./assets/index-Bwal1j2L.js",
-  "./assets/index-S8kRCF4C.css",
-  "./assets/index-legacy-CWG3ETSs.js",
+  "./assets/index-CJLj_CEx.css",
+  "./assets/index-DQ_aVXfW.js",
+  "./assets/index-legacy-Dx-eZX-p.js",
   "./assets/polyfills-CkqIrqV9.js",
   "./assets/polyfills-legacy-BDphtoPN.js",
   "./bgm/README.txt",
